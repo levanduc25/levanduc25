@@ -1,5 +1,5 @@
 # 💫 About Me:
-- Hi, My name is Đức <br>- I'm a final-year student at Electric Power University.<br>- My major is software engineering.
+<br>- Hi, My name is Đức <br>- I'm a final-year student at Electric Power University.<br>- My major is software engineering.
 
 
 ## 🌐 Socials:
